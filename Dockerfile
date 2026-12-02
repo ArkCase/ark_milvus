@@ -6,7 +6,7 @@ ARG PUBLIC_REGISTRY="public.ecr.aws"
 ARG PRIVATE_REGISTRY
 ARG ARCH="x86_64"
 ARG OS="linux"
-ARG VER="3.0.3"
+ARG VER="3.0.6"
 ARG PKG="milvus"
 ARG APP_USER="milvus"
 ARG MILVUS_HOME="/app/${APP_USER}"
